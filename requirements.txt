@@ -9,3 +9,4 @@ ollama
 python-dotenv
 pyyaml
 pytest
+docling
