@@ -1,0 +1,20 @@
+# Configuration for German Bank Policy RAG Project
+
+paths:
+  raw_data: "Data/Bafin"
+  internal_policy: "Data/bank_Internal_policy"
+  processed_data: "Data/processed"
+  vector_db: "Data/vector_db"
+
+models:
+  embedding:
+    name: "sentence-transformers/all-MiniLM-L6-v2" # or Ollama model name
+    provider: "huggingface" # options: huggingface, ollama
+  llm:
+    name: "mistral" # Ollama model name
+    provider: "ollama"
+    temperature: 0.1
+
+chunking:
+  size: 1000
+  overlap: 200

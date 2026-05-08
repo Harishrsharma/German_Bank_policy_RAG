@@ -1,0 +1,11 @@
+# Requirements for RAG Pipeline
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+pypdf
+sentence-transformers
+ollama
+python-dotenv
+pyyaml
+pytest
